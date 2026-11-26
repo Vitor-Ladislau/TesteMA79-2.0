@@ -1,0 +1,125 @@
+/* Paleta de Cores Oficial Inspirada na WEG (Azul) */
+:root {
+    --weg-blue: #003366;       /* Azul corporativo escuro */
+    --weg-blue-light: #0055a5; /* Azul intermediário */
+    --weg-orange: rgb(4, 0, 255);     /* Azul vibrante característico */
+    --bg-light: #F4F6F9;       /* Fundo cinza bem claro */
+    --text-dark: #333333;      /* Texto principal */
+    --text-muted: #666666;     /* Texto secundário */
+    --white: #FFFFFF;
+}
+
+/* Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif, Arial, sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho */
+.header {
+    background: linear-gradient(135deg, var(--weg-blue), var(--weg-blue-light));
+    color: var(--white);
+    padding: 50px 0;
+    text-align: center;
+    border-bottom: 5px solid var(--weg-orange);
+}
+
+.badge {
+    background-color: var(--weg-orange);
+    color: var(--white);
+    padding: 6px 14px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Conteúdo Principal */
+.main-content {
+    padding: 40px 20px;
+}
+
+.card {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+    border-left: 4px solid var(--weg-blue-light);
+}
+
+.card h2 {
+    color: var(--weg-blue);
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: var(--text-muted);
+    margin-bottom: 15px;
+}
+
+/* Lista de Funcionalidades */
+.features-list {
+    list-style-type: none;
+    margin-top: 15px;
+}
+
+.features-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    color: var(--text-dark);
+}
+
+.features-list li:last-child {
+    border-bottom: none;
+}
+
+/* Bloco de Código de Exemplo */
+pre {
+    background-color: #1e1e1e;
+    color: #dcdcdc;
+    padding: 15px;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.9rem;
+    margin-top: 15px;
+}
+
+/* Rodapé */
+.footer {
+    background-color: var(--weg-blue);
+    color: var(--white);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
